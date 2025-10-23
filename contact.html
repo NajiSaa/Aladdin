@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Aladdin Advisory Services</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="/"><img src="assets/images/logo-placeholder.svg" alt="logo" class="logo">Aladdin Advisory Services</a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="investments.html">Investments</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Contact Us</h1>
+  <p>Please reach out to schedule a consultation or request more information.</p>
+
+  <div class="contact-grid">
+    <div class="contact-info">
+      <h3>Head Office</h3>
+      <p>Paseo lomas altas 136<br>MIGUEL HIDALGO, CDMX, MX</p>
+      <p>Phone: +971 52 555 4980</p>
+      <p>Email: <a href="mailto:hello@aladdin-advisory.com">hello@aladdin-advisory.com</a> (placeholder)</p>
+    </div>
+
+    <div class="contact-form">
+      <h3>Send a message</h3>
+      <!-- STATIC version: the form posts to mailto via JS fallback. -->
+      <!-- FUNCTIONAL version: replace the action value with your Formspree form endpoint like "https://formspree.io/f/yourformid" -->
+      <form id="contactForm" method="POST" action="https://formspree.io/f/your_form_id_here">
+        <label for="name">Full name</label>
+        <input id="name" name="name" type="text" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="6" required></textarea>
+        <button type="submit" class="btn">Send message</button>
+      </form>
+
+      <p class="note">If you prefer not to configure Formspree, the form will still attempt to use your mail client via a fallback.</p>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h4>Aladdin Advisory Services</h4>
+      <p>Paseo lomas altas 136<br>MIGUEL HIDALGO, CDMX, MX</p>
+      <p>Phone: +971 52 555 4980</p>
+    </div>
+    <div>
+      <h4>Quick links</h4>
+      <p><a href="about.html">About</a> · <a href="services.html">Services</a> · <a href="investments.html">Investments</a></p>
+    </div>
+    <div>
+      <h4>Follow</h4>
+      <p>LinkedIn · Twitter · (placeholders)</p>
+    </div>
+  </div>
+  <div class="small">© 2025 Aladdin Advisory Services</div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
